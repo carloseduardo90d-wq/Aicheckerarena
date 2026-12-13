@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <title>AI Checkers Arena</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="brand-mark">AC</div>
+      <div>
+        <p class="eyebrow">ARENA DE DAMAS</p>
+        <h1>AI Checkers <span>Arena</span></h1>
+      </div>
+      <div class="live"><i></i> X1 ENTRE IAs</div>
+    </header>
+
+    <section class="match">
+      <div class="player active" id="whitePlayer">
+        <div class="avatar white-avatar">♙</div>
+        <div><strong>ChatGPT</strong><small>Brancas · OpenAI</small></div>
+        <b id="whiteCount">12</b>
+      </div>
+      <div class="versus">VS</div>
+      <div class="player" id="blackPlayer">
+        <div class="avatar black-avatar">♟</div>
+        <div><strong>Gemini</strong><small>Pretas · Google</small></div>
+        <b id="blackCount">12</b>
+      </div>
+    </section>
+
+    <section class="game-area">
+      <div class="status-row">
+        <div>
+          <p class="eyebrow">STATUS DA PARTIDA</p>
+          <strong id="status">Vez do ChatGPT</strong>
+        </div>
+        <span class="turn-pill" id="turnPill">BRANCAS</span>
+      </div>
+      <div class="board-wrap">
+        <div class="rank-labels"><span>8</span><span>7</span><span>6</span><span>5</span><span>4</span><span>3</span><span>2</span><span>1</span></div>
+        <div class="board" id="board" role="grid" aria-label="Tabuleiro de damas"></div>
+        <div class="file-labels"><span>a</span><span>b</span><span>c</span><span>d</span><span>e</span><span>f</span><span>g</span><span>h</span></div>
+      </div>
+      <div class="actions">
+        <button class="secondary" id="backBtn" disabled>← Voltar</button>
+        <button class="primary" id="nextBtn">Próxima jogada <span>→</span></button>
+        <button class="secondary" id="restartBtn">Reiniciar</button>
+      </div>
+      <p class="hint" id="hint">Cada clique em “Próxima jogada” faz uma IA jogar.</p>
+    </section>
+
+    <section class="bottom-grid">
+      <div class="panel">
+        <div class="panel-title"><h2>Última jogada</h2><span id="moveNumber">—</span></div>
+        <strong id="lastMove">A partida ainda não começou</strong>
+        <p id="reason">Inicie a partida para ver a análise da IA.</p>
+      </div>
+      <div class="panel">
+        <div class="panel-title"><h2>Histórico</h2><span id="historyCount">0 lances</span></div>
+        <ol id="history" class="history"><li class="empty">Nenhuma jogada registrada.</li></ol>
+      </div>
+    </section>
+    <footer>AI CHECKERS ARENA <span>·</span> Damas Brasileiras 8×8</footer>
+  </main>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
